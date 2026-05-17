@@ -27,7 +27,7 @@ printf "%s\n" "$opkg_repos" > /opt/etc/opkg/feedly.conf
 for old_repo in /opt/etc/opkg/keensnap.conf /opt/etc/opkg/sms2gram.conf /opt/etc/opkg/web4static.conf; do
   [ -f "$old_repo" ] && rm -f "$old_repo"
 done
-
+opkg install ca-certificates wget-ssl
+opkg remove wget-nossl
 opkg update
-
 exit 0
