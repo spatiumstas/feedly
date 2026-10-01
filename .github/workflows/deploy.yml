@@ -103,6 +103,7 @@ jobs:
             "spatiumstas/KeenSnap"
             "spatiumstas/entware-go"
             "spatiumstas/tg-ws-proxy-go"
+            "dan0102dan/mt-c"
           )
 
           for src in "${SOURCES[@]}"; do
